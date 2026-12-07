@@ -1,0 +1,4 @@
+node_modules
+.next
+data/signups.jsonl
+next-env.d.ts
