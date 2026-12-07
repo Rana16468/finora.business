@@ -17,4 +17,4 @@ npm run build && npm start
 - Deploy on Cloudflare Pages with `npm run pages:build` as the build command and `.vercel/output/static` as the build output directory.
 - Validation events are centralized in `lib/analytics.ts`. They are dispatched as the `finora:analytics` browser event and forwarded to `gtag` / `fbq` when either integration is present. Events include page/session starts, language switches, video play/completion, lead form start/submission, video errors, and WhatsApp clicks.
 - WhatsApp community and helpline URLs are configured near the top of `components/Landing.tsx`.
- asdfd
+ 
